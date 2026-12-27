@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RIN CHESS</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#121214"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<title>RIN CHESS</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#121214"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="ui.css"></head><body>
 <header><h1>RIN CHESS</h1>
 <select id="mode" aria-label="Mode"><option value="ai">Lawan komputer</option><option value="pvp">2 pemain</option><option value="cvc">Komputer vs komputer</option></select>
 <select id="side" aria-label="Warna"><option value="w">Saya putih</option><option value="b">Saya hitam</option></select>
@@ -22,4 +22,4 @@
 <div class="row"><button data-a="load">Muat</button><button data-a="fen">Tulis FEN</button><button data-a="pgn">Tulis PGN</button></div></aside></main>
 <dialog id="promo"><p>Promosi jadi apa?</p><button value="q">Menteri</button><button value="r">Benteng</button><button value="b">Gajah</button><button value="n">Kuda</button></dialog>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
-<script src="script.js"></script><script src="analysis.js"></script><script src="extra.js"></script><script src="features.js"></script><script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script></body></html>
+<script src="script.js"></script><script src="analysis.js"></script><script src="extra.js"></script><script src="features.js"></script><script src="ui.js"></script><script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script></body></html>
