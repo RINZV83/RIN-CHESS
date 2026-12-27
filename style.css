@@ -30,3 +30,8 @@ dialog{background:var(--panel);color:var(--ink);border:1px solid var(--gold)}
 #report{max-height:260px;overflow:auto}
 #opq{font:inherit;width:100%;padding:8px}#oplist{max-height:220px;overflow:auto;display:flex;flex-direction:column;gap:4px}
 #oplist button{text-align:left}
+.sq small{position:absolute;font:700 2.4cqw system-ui;color:#111;text-shadow:none;pointer-events:none}
+.rk{top:2px;left:3px}.fl{bottom:2px;right:3px}
+#fx{max-height:300px;overflow:auto;border-bottom:1px solid var(--gold)}#fx button{margin:2px}#fx input{font:inherit;width:100%;padding:8px}
+.blind .sq{color:transparent!important;text-shadow:none!important}.blind .dot::after,.blind .cap::after{display:none}.blind .check{background:var(--light)!important}.blind .sq.d.check{background:var(--dark)!important}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--panel);border:1px solid var(--gold);padding:10px 16px;border-radius:6px}

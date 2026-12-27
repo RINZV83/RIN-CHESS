@@ -96,6 +96,8 @@ function render(){
     if(m) b.classList.add(p||m.flags.includes('e')?'cap':'dot');
     if(hint&&(s===hint.from||(hintLv>2&&s===hint.to))) b.classList.add('hint');
     b.setAttribute('aria-label',s+(p?' '+NAME[p.type]+(p.color==='w'?' putih':' hitam'):''));
+    if(i%8===0) b.insertAdjacentHTML('beforeend','<small class="rk">'+r+'</small>');
+    if(i>=56) b.insertAdjacentHTML('beforeend','<small class="fl">'+'abcdefgh'[f]+'</small>');
     b.onclick=()=>click(s); $('board').append(b);
   }
   $('arrow').innerHTML='';

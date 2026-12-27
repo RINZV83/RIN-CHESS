@@ -1,5 +1,5 @@
-const CACHE = 'rin-v3';
-const FILES = ['./','index.html','style.css','script.js','analysis.js','extra.js','manifest.json','icon-192.png','icon-512.png',
+const CACHE = 'rin-v5';
+const FILES = ['./','index.html','style.css','script.js','analysis.js','extra.js','features.js','manifest.json','icon-192.png','icon-512.png',
   'https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/stockfish.js/10.0.2/stockfish.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
